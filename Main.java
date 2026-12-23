@@ -23,8 +23,13 @@ public class Main {
             grade = "Fail";
         }
 
+        double percentage = (student.marks / 100.0) * 100;
+        String status = (student.marks >= 50) ? "Pass" : "Fail";
+
         System.out.println("Student: " + student.name);
+        System.out.println("Percentage: " + percentage + "%");
         System.out.println("Grade: " + grade);
+        System.out.println("Status: " + status);
 
         input.close();
     }
